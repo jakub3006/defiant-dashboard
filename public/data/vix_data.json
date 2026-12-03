@@ -1,10 +1,5 @@
 [
   {
-    "date": "2025-11-25",
-    "value": "18.56",
-    "source": "yahoo"
-  },
-  {
     "date": "2025-11-26",
     "value": "17.19",
     "source": "yahoo"
@@ -1291,7 +1286,12 @@
   },
   {
     "date": "2026-12-02",
-    "value": "18.42",
+    "value": "18.38",
+    "source": "yahoo"
+  },
+  {
+    "date": "2026-12-03",
+    "value": "18.29",
     "source": "yahoo"
   }
 ]
