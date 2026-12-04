@@ -357,12 +357,18 @@
     "realtime_start": "2026-12-04",
     "realtime_end": "2026-12-04",
     "date": "2026-09-01",
-    "value": "159128"
+    "value": "159071"
   },
   {
     "realtime_start": "2026-12-04",
     "realtime_end": "2026-12-04",
     "date": "2026-10-01",
-    "value": "159293"
+    "value": "159215"
+  },
+  {
+    "realtime_start": "2026-12-04",
+    "realtime_end": "2026-12-04",
+    "date": "2026-11-01",
+    "value": "159209"
   }
 ]
