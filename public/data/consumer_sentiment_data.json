@@ -1,9 +1,8 @@
 [
   {
     "date": "2026-12-04",
-    "value": "",
-    "Forecast": "53.4",
-    "source": "forexfactory.com"
+    "value": "55.7",
+    "Forecast": "53.4"
   },
   {
     "date": "2026-11-20",
@@ -44,10 +43,5 @@
     "date": "2026-08-14",
     "value": "51.0",
     "Forecast": "54.7"
-  },
-  {
-    "date": "2026-07-31",
-    "value": "55.2",
-    "Forecast": "54.4"
   }
 ]
