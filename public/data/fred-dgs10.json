@@ -2,12 +2,6 @@
   {
     "realtime_start": "2026-12-08",
     "realtime_end": "2026-12-08",
-    "date": "2025-10-31",
-    "value": "4.11"
-  },
-  {
-    "realtime_start": "2026-12-08",
-    "realtime_end": "2026-12-08",
     "date": "2025-11-03",
     "value": "4.13"
   },
@@ -1713,6 +1707,12 @@
     "realtime_start": "2026-12-08",
     "realtime_end": "2026-12-08",
     "date": "2026-12-04",
+    "value": "5.01"
+  },
+  {
+    "realtime_start": "2026-12-08",
+    "realtime_end": "2026-12-08",
+    "date": "2026-12-07",
     "value": "5.01"
   }
 ]
