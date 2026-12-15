@@ -339,24 +339,30 @@
     "realtime_start": "2026-12-15",
     "realtime_end": "2026-12-15",
     "date": "2026-07-01",
-    "value": "156.834"
+    "value": "156.915"
   },
   {
     "realtime_start": "2026-12-15",
     "realtime_end": "2026-12-15",
     "date": "2026-08-01",
-    "value": "157.482"
+    "value": "157.55"
   },
   {
     "realtime_start": "2026-12-15",
     "realtime_end": "2026-12-15",
     "date": "2026-09-01",
-    "value": "159.699"
+    "value": "159.792"
   },
   {
     "realtime_start": "2026-12-15",
     "realtime_end": "2026-12-15",
     "date": "2026-10-01",
-    "value": "160.254"
+    "value": "159.931"
+  },
+  {
+    "realtime_start": "2026-12-15",
+    "realtime_end": "2026-12-15",
+    "date": "2026-11-01",
+    "value": "159.731"
   }
 ]
